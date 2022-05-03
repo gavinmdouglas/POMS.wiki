@@ -1,3 +1,5 @@
+### Questions
+
 * [How should I cite POMS?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-should-i-cite-poms)
  
 * [How can I get help using POMS?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-help-using-poms)
@@ -8,6 +10,7 @@
 
 * [How can I get the taxa labels of tips on either side of a node?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-the-taxa-labels-of-tips-on-either-side-of-a-node)
 
+<br/>
 
 ### How should I cite POMS? 
 Please cite this pre-print if you use POMS:
@@ -16,11 +19,13 @@ Please cite this pre-print if you use POMS:
 
 Be sure to also cite any related tools you might have used as well, such as [ape](https://rdrr.io/cran/ape/) and [ggtree](https://guangchuangyu.github.io/ggtree-book/chapter-ggtree.html), depending on your workflow.
 
+<br/>
 
 ### How can I get help using POMS?
 
 Please [open an issue](https://github.com/gavinmdouglas/POMS/issues) on this repository if you would like to ask a question or make a comment.
 
+<br/>
 
 ### What if I want to use a different approach for calculating (or testing for differences in) sample balances?
 
@@ -28,11 +33,13 @@ You can specify custom balances for all non-negligible nodes in a tree, as well 
 
 This means that you can use any statistical framework you want for identifying BSNs! E.g., you could perform tests that take confounding variables and repeated measures into account. Alternatively, you might want to use a tool like [PhILR](https://bioconductor.org/packages/release/bioc/html/philr.html) to compute balances using a more sophisticated approach.
 
+<br/>
 
 ### What if I have continuous sample data rather than specific groups?
 
 You can use continuous sample data as long as this data is used to identify BSNs before running the POMS workflow. The only thing that matters is whether the BSNs can be split into one of two groups. For instance, based on a correlation test one could identify BSNs with balances that are positively or negatively associated with a given continuous sample variable. One would just need to re-code "positive" and "negative" as "group1" and "group2", and specify the BSN results with the `manual_BSN_dir` option ([see related question above](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#what-if-i-want-to-use-a-different-approach-for-calculating-or-testing-for-differences-in-sample-balances)) to use this data with POMS.
 
+<br/>
 
 ### How can I get the taxa labels of tips on either side of a node?
 
