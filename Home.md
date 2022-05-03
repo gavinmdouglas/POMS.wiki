@@ -1,11 +1,6 @@
 POMS is currently in **beta release**.
 
-### Installation
 
-```R
-library(devtools)
-install_github("gavinmdouglas/POMS", ref = "main")
-```
 
 ### Key function
 
