@@ -4,9 +4,9 @@
 * [Visualizing FSNs and BSNs for a given function]()
 
 
-# Identifying representative taxa on each side of a particular node
+### Identifying representative taxa on each side of a particular node
 
 
-# Visualizing FSNs and BSNs for a given function
+### Visualizing FSNs and BSNs for a given function
 
 
