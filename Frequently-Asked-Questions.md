@@ -6,7 +6,7 @@
  
 * [What if I have continuous sample data rather than specific groups?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#what-if-i-have-continuous-sample-data-rather-than-specific-groups)
 
-* [How can I get the taxa labels of tips on either side of a node?]()
+* [How can I get the taxa labels of tips on either side of a node?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-the-taxa-labels-of-tips-on-either-side-of-a-node)
 
 
 ### How can I cite POMS? 
