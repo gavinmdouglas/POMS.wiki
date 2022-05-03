@@ -10,7 +10,10 @@
 
 * [How can I get the taxa labels of tips on either side of a node?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-the-taxa-labels-of-tips-on-either-side-of-a-node)
 
+* [How could I visualize the POMS results?]()
+
 <br/>
+
 
 ### How should I cite POMS? 
 Please cite this pre-print if you use POMS:
@@ -44,4 +47,11 @@ You can use continuous sample data as long as this data is used to identify BSNs
 ### How can I get the taxa labels of tips on either side of a node?
 
 You can use the `node_taxa` function for this purpose ([see example](https://github.com/gavinmdouglas/POMS/wiki/Other-examples#identifying-representative-taxa-on-each-side-of-a-particular-node)), which is useful if you would like to see the representative taxa underlying a certain BSN, for instance.
+
+
+### How could I visualize the POMS results?
+
+One key way to visualize the results would be to make summaries of the number of FSNs of each type, particularly for any functions that are significant based on the multinomial test.
+
+If you want to visualize the FSNs and BSNs for a small set of functions over a phylogenetic tree, you can see how to do that in [this example](https://github.com/gavinmdouglas/POMS/wiki/Other-examples#visualizing-fsns-and-bsns-for-a-given-function).
 
