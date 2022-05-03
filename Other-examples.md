@@ -162,7 +162,7 @@ In this example, all tested nodes are annotated with squares (i.e., all nodes la
 The square colour represents whether it is a FSN or not, and what type of FSN if it intersects with a BSN. The black circles indicate which nodes are BSNs.
 
 Specifically:
-* Square present: Node tested
+* Square present: Node tested (i.e., potentially could be a FSN and/or BSN)
 * White square: Non-FSN
 * Grey square: FSN at node, but no BSN
 * Red square: FSN at node, and enrichment is in taxa relatively more abundant in group 1 samples
