@@ -159,7 +159,7 @@ ggtree(K07106_node_info$prepped_tree, layout  =  "rectangular", branch.length = 
 
 In this example, all tested nodes are annotated with squares (i.e., all nodes lacking a square at all were considered negligible and were ignored by the pipeline).
 
-The square colour represents whether it is a FSN or not, and what type of FSN if it intersects with a BSN. The presence and circle colour represent the different BSN types.
+The square colour represents whether it is a FSN or not, and what type of FSN if it intersects with a BSN. The black circles indicate which nodes are BSNs.
 
 Specifically:
 * Square present: Node tested
