@@ -5,7 +5,7 @@
 * [What if I want to use a different approach for calculating (or testing for differences in) sample balances?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#what-if-i-want-to-use-a-different-approach-for-calculating-or-testing-for-differences-in-sample-balances)
  
  
- \
+\
 
 # How can I cite POMS? 
 You can cite this pre-print:
