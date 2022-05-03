@@ -1,5 +1,3 @@
-### Key function
-
 The key POMS function is `POMS_pipeline`, which requires tables of taxa and function abundances, a tree of taxa, and sample names split into group1 and group2.       
 
 This function identifies significant nodes based on sample balances using a Wilcoxon test by default, or significant nodes can be specified manually. Significant nodes are referred to as Balance-Significant Nodes (BSNs). Fisher's exact tests are run at each node in the tree with sufficient numbers of underlying tips on each side. Significant nodes based on this test are referred to as Function-Significant Nodes (FSNs). The key output is the tally of the intersecting nodes based on the sets of BSNs and FSNs.
