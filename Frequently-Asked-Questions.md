@@ -1,4 +1,4 @@
-* [How can I cite POMS?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-cite-poms)
+* [How should I cite POMS?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-should-i-cite-poms)
  
 * [How can I get help using POMS?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-help-using-poms)
 
