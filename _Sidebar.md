@@ -6,4 +6,6 @@
 
 **[Basic workflow](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow)**
 
+**[Other examples](https://github.com/gavinmdouglas/POMS/wiki/Other-examples)
+
 **[Frequently asked questions](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions)**
