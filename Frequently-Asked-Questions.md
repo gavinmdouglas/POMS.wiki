@@ -9,7 +9,7 @@
 * [How can I get the taxa labels of tips on either side of a node?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-the-taxa-labels-of-tips-on-either-side-of-a-node)
 
 
-### How can I cite POMS? 
+### How should I cite POMS? 
 You can cite this pre-print:
 [Gavin M. Douglas, Molly G. Hayes, Morgan G. I. Langille, Elhanan Borenstein. 2022. Integrating phylogenetic and functional data in microbiome studies. bioRxiv. doi: 10.1101/2022.02.21.480893.](https://www.biorxiv.org/content/10.1101/2022.02.21.480893v1)
 
