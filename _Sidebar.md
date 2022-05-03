@@ -1,4 +1,4 @@
-[Home](https://github.com/gavinmdouglas/POMS/wiki/Home)
+[Home](https://github.com/gavinmdouglas/POMS/wiki/Introduction)
 
 [Installation](https://github.com/gavinmdouglas/POMS/wiki/Installation)
 
