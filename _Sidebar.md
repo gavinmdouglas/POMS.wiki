@@ -2,7 +2,7 @@
 
 **[Installation](https://github.com/gavinmdouglas/POMS/wiki/Installation)**
 
-**[Package functions](https://github.com/gavinmdouglas/POMS/wiki/Package-functions)**
+**[Package overview](https://github.com/gavinmdouglas/POMS/wiki/Package-overview)**
 
 **[Basic workflow](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow)**
 
