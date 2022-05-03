@@ -4,8 +4,7 @@
 
 * [What if I want to use a different approach for calculating (or testing for differences in) sample balances?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#what-if-i-want-to-use-a-different-approach-for-calculating-or-testing-for-differences-in-sample-balances)
 
- \
- \
+
 
 # How can I cite POMS? 
 You can cite this pre-print:
@@ -13,15 +12,13 @@ You can cite this pre-print:
 
 Be sure to also cite any related tools you might have used as well, such as [ape](https://rdrr.io/cran/ape/) and [ggtree](https://guangchuangyu.github.io/ggtree-book/chapter-ggtree.html), depending on your workflow.
 
- \
- \
+
 
 # How can I get help using POMS?
 
 Please [open an issue](https://github.com/gavinmdouglas/POMS/issues) on this repository if you would like to ask a question or make a comment.
 
- \
- \
+
 
 # What if I want to use a different approach for calculating (or testing for differences in) sample balances?
 
