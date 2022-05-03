@@ -2,7 +2,7 @@
  
 * [How can I get help using POMS?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-help-using-poms)
 
-* [What if I want to use a different approach for calculating (or testing for differences in) sample balance?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#what-if-i-want-to-use-a-different-approach-for-calculating-or-testing-for-differences-in-sample-balance)
+* [What if I want to use a different approach for calculating (or testing for differences in) sample balances?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#what-if-i-want-to-use-a-different-approach-for-calculating-or-testing-for-differences-in-sample-balances)
 
 # How can I cite POMS? 
 You can cite this pre-print:
@@ -16,7 +16,7 @@ Be sure to also cite any related tools you might have used as well, such as [ape
 Please [open an issue](https://github.com/gavinmdouglas/POMS/issues) on this repository if you would like to ask a question or make a comment.
 
 
-# What if I want to use a different approach for calculating (or testing for differences in) sample balance?
+# What if I want to use a different approach for calculating (or testing for differences in) sample balances?
 
 You can specify custom balances for all non-negligible nodes in a tree, as well as the set of balance significant nodes, and direction of the difference (i.e., group1 or group2) in the POMS_pipeline function. Check out the `manual_BSNs`, `manual_balances`, and `manual_BSN_dir` options in the function documentation for details. Not that this requires that node names be present in the input tree. 
 
