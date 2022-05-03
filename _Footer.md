@@ -1,1 +1,1 @@
-If you have any comments or questions, please feel free to create a new [issue](https://github.com/gavinmdouglas/POMS/issues).
+If you have any comments or questions, please feel free to create a new [issue](https://github.com/gavinmdouglas/POMS/issues). You can also check the list of [frequently asked questions](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions).
