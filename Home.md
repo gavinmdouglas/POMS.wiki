@@ -5,9 +5,9 @@
 **POMS is a package for identifying functions (e.g., microbial gene families) that are encoded (or lacked) by disparate taxa that differ in abundance in the same sample direction. Such functions are referred to as consistently enriched functions, which could represent functions that are adaptive for many taxa in a given environment**. 
 
 Please see the side-bar for usage examples and documentation.
- \
- \
- \
+<br/>
+<br/>
+
 Pre-print:\
 [Gavin M. Douglas, Molly G. Hayes, Morgan G. I. Langille, Elhanan Borenstein. 2022. \
 Integrating phylogenetic and functional data in microbiome studies. \
