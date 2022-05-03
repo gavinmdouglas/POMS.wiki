@@ -2,7 +2,7 @@
 
     * [How can I cite POMS?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-cite-poms)
  
-    * [How can I get help with using POMS?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-help-with-using-poms)
+    * [How can I get help using POMS?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-help-with-using-poms)
 
 
 # General
@@ -15,6 +15,6 @@ Be sure to also cite any related tools you might have used as well, such as [ape
 
 
 
-## How can I get help with using POMS?
+## How can I get help using POMS?
 
 Please [open an issue](https://github.com/gavinmdouglas/POMS/issues) on this repository if you would like to ask a question or make a comment.
