@@ -1,0 +1,20 @@
+# General
+
+## How can I cite POMS?
+
+
+
+## How can I get help with using POMS?
+
+
+
+
+
+You can cite this pre-print:
+[Gavin M. Douglas, Molly G. Hayes, Morgan G. I. Langille, Elhanan Borenstein. 2022. Integrating phylogenetic and functional data in microbiome studies. bioRxiv. doi: 10.1101/2022.02.21.480893.](https://www.biorxiv.org/content/10.1101/2022.02.21.480893v1)
+
+Be sure to cite any related tools you might have used as well, such as [ape](https://rdrr.io/cran/ape/) and [ggtree](https://rdrr.io/cran/ape/), depending on your workflow.
+
+
+
+Please [open an issue](https://github.com/gavinmdouglas/POMS/issues) on this repository if you would like to ask a question or make a comment.
