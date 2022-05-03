@@ -2,8 +2,9 @@
 
 * [Identifying representative taxa on each side of a particular node](https://github.com/gavinmdouglas/POMS/wiki/Other-examples#identifying-representative-taxa-on-each-side-of-a-particular-node)
 
-
 * [Visualizing FSNs and BSNs for a given function](https://github.com/gavinmdouglas/POMS/wiki/Other-examples#visualizing-fsns-and-bsns-for-a-given-function)
+
+<br/>
 
 
 ### Identifying representative taxa on each side of a particular node
@@ -57,6 +58,8 @@ node_taxa(in_tree = POMS_out$tree,
 ```
 
 The output is the full taxonomic string for the representative taxa on the left and right-hand side of the node (note that which is left vs right is arbitrary). As is often the case when looking at representative taxa underlying nodes, it's often quite broad (family-level in this case) and also very similar on both sides of the node (or identical, as is the case here!). This was one motivating factor for why we wanted to add microbial functions into the balance tree framework by making POMS: identifying BSNs on their own often is not very biologically informative.
+<br/>
+<br/>
 
 ### Visualizing FSNs and BSNs for a given function
 
