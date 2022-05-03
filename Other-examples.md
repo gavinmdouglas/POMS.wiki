@@ -152,7 +152,6 @@ ggtree(K07106_node_info$prepped_tree, layout  =  "rectangular", branch.length = 
   geom_nodepoint(aes(subset = (node %in% K07106_node_info$FSNs_group2_enrich_i)), color = "black", fill = "blue", alpha = 0.3, size = 10, pch = 22) +
   geom_nodepoint(aes(subset = (node %in% K07106_node_info$FSNs_at_nonBSNs_i)), color = "black", fill = "grey", alpha = 0.75, size = 10, pch = 22) +
   geom_nodepoint(aes(subset = (node %in% K07106_node_info$all_BSNs_i)), color = "black", fill = "black", alpha = 0.75, size = 6, pch = 21) +
-  geom_nodepoint(aes(subset = (node %in% K07106_node_info$BSNs_at_nonFSNs_i)), color = "black", fill = "grey", alpha = 0.75, size = 6, pch = 21) +
   geom_nodelab(hjust = -0.1, vjust = 0.5)
 ```
 
@@ -169,8 +168,7 @@ Specifically:
 * Red square: FSN at node, and enrichment is in taxa relatively more abundant in group 1 samples
 * Blue square: FSN at node, and enrichment is in taxa relatively more abundant in group 2 samples
 * Missing circle: Non-BSN
-* Grey circle: BSN at node, but no FSN
-* Black circle: BSN at node and also a FSN
+* Black circle: BSN at node
 
 This is just one way that I believe is reasonable to visualize this data and you may find you prefer a different annotation system.
 
@@ -182,9 +180,7 @@ ggtree(K07106_node_info$prepped_tree, layout  =  "circular", branch.length = "no
   geom_nodepoint(aes(subset = (node %in% K07106_node_info$FSNs_group1_enrich_i)), color = "black", fill = "red", alpha = 0.3, size = 10, pch = 22) +
   geom_nodepoint(aes(subset = (node %in% K07106_node_info$FSNs_group2_enrich_i)), color = "black", fill = "blue", alpha = 0.3, size = 10, pch = 22) +
   geom_nodepoint(aes(subset = (node %in% K07106_node_info$FSNs_at_nonBSNs_i)), color = "black", fill = "grey", alpha = 0.75, size = 10, pch = 22) +
-  geom_nodepoint(aes(subset = (node %in% K07106_node_info$all_BSNs_i)), color = "black", fill = "black", alpha = 0.75, size = 6, pch = 21) +
-  geom_nodepoint(aes(subset = (node %in% K07106_node_info$BSNs_at_nonFSNs_i)), color = "black", fill = "grey", alpha = 0.75, size = 6, pch = 21)
-
+  geom_nodepoint(aes(subset = (node %in% K07106_node_info$all_BSNs_i)), color = "black", fill = "black", alpha = 0.75, size = 6, pch = 21)
 ```
 
 <img src="https://github.com/gavinmdouglas/POMS/blob/main/images/ggtree_ex2.png" width=700/>
