@@ -1,4 +1,4 @@
-The available POMS code is currently in **beta release**.
+POMS is currently in **beta release**.
 
 ### Installation
 
