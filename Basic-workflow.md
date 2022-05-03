@@ -17,13 +17,16 @@ _Note: the options `min_num_tips`, `multinomial_min_FSNs`, and `min_func_instanc
 
 ```R
 setwd("path/to/POMS/example_files/")
+
 library(POMS)
+
 ex_taxa_abun <- read.table("ex_taxa_abun.tsv.gz", header = TRUE, sep = "\t", row.names = 1)
 ex_func <- read.table("ex_func.tsv.gz", header = TRUE, sep = "\t", row.names = 1)
 ex_tree <- ape::read.tree("ex_tree.newick")
 ex_group1 <- read.table("ex_group1.txt.gz", stringsAsFactors = FALSE)$V1
 ex_group2 <- read.table("ex_group2.txt.gz", stringsAsFactors = FALSE)$V1
-# Example of how to run main POMS function. 
+
+# Command to run main POMS pipeline
 POMS_out <- POMS_pipeline(abun = ex_taxa_abun,
                           func = ex_func,
                           phylogeny = ex_tree,
