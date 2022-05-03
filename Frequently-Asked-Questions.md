@@ -6,6 +6,8 @@
  
 * [What if I have continuous sample data rather than specific groups?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#what-if-i-have-continuous-sample-data-rather-than-specific-groups)
 
+* [How can I get the taxa labels of tips on either side of a node?]()
+
 
 ### How can I cite POMS? 
 You can cite this pre-print:
@@ -29,3 +31,9 @@ This means that you can use any statistical framework you want for identifying B
 ### What if I have continuous sample data rather than specific groups?
 
 You can use continuous sample data as long as this data is used to identify BSNs before running the POMS workflow. The only thing that matters is whether the BSNs can be split into one of two groups. For instance, based on a correlation test one could identify BSNs with balances that are positively or negatively associated with a given continuous sample variable. One would just need to re-code "positive" and "negative" as "group1" and "group2", and specify the BSN results with the `manual_BSN_dir` option ([see related question above](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#what-if-i-want-to-use-a-different-approach-for-calculating-or-testing-for-differences-in-sample-balances)) to use this data with POMS.
+
+
+### How can I get the taxa labels of tips on either side of a node?
+
+You can use the `node_taxa` function for this purpose ([see example](https://github.com/gavinmdouglas/POMS/wiki/Other-examples#identifying-representative-taxa-on-each-side-of-a-particular-node)), which is useful if you would like to see the representative taxa underlying a certain BSN, for instance.
+
