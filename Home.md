@@ -8,7 +8,7 @@ Please see the side-bar for usage examples and documentation.
 <br/>
 <br/>
 
-Pre-print:\
+Preprint:\
 [Gavin M. Douglas, Molly G. Hayes, Morgan G. I. Langille, Elhanan Borenstein. 2022. \
 Integrating phylogenetic and functional data in microbiome studies. \
 bioRxiv. doi: 10.1101/2022.02.21.480893.](https://www.biorxiv.org/content/10.1101/2022.02.21.480893v1)
