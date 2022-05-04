@@ -26,10 +26,10 @@ ex_tree <- ape::read.tree("ex_tree.newick")
 ex_group1 <- read.table("ex_group1.txt.gz", stringsAsFactors = FALSE)$V1
 ex_group2 <- read.table("ex_group2.txt.gz", stringsAsFactors = FALSE)$V1
 
-# Command to run main POMS pipeline
+# Example of how to run main POMS function. 
 POMS_out <- POMS_pipeline(abun = ex_taxa_abun,
                           func = ex_func,
-                          phylogeny = ex_tree,
+                          tree = ex_tree,
                           group1_samples = ex_group1,
                           group2_samples = ex_group2,
                           ncores = 1,
