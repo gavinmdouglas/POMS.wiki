@@ -69,3 +69,4 @@ The other default output elements in `POMS_out` are:
 
 * `multinomial_exp_prop`: expected proportions of the three function enrichment categories based on the counts of significant nodes based on functions and balances.
 
+* `tree`: the prepped tree used by the pipeline, including the added node labels if a tree lacking labels was provided. This tree will also have been subset to only those tips found in the abundance table, and midpoint rooted (if it was not already rooted).
