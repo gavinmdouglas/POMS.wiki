@@ -44,7 +44,7 @@ POMS_out <- POMS_pipeline(abun = ex_taxa_abun,
 The above usage example will produce a list called `POMS_out`. This can be a very large list full of intermediate objects when `detailed=TRUE`. However, most users will just be interested in the output results dataframe. Usually there will be many rows to this dataframe, but in this case there are only two because that's how many functions were tested. Accordingly, we can look at the transposed version of this dataframe to see it better.
 
 ```R
-t(POMS_out$df)
+t(POMS_out$results)
 #                        K07106 K02036
 # num_FSNs                    4 5.0000
 # num_FSNs_group1_enrich      2 5.0000
@@ -61,6 +61,11 @@ t(POMS_out$df)
 * `multinomial_p` and `multinomial_corr` P and corrected P-value (`BH` by default) based on multinomial test.
 
 The other default output elements in `POMS_out` are:
-* `balances_info`: Summary of the balance tree information, including the balances at each node and lists of the tip names within each subtree below each node.
-* `sig_nodes`: Nodes that are significantly different based on sample balances (BSNs).
-* `multinomial_exp_prop`: Expected proportions of the three function enrichment categories based on the counts of significant nodes based on functions and balances.
+* `balance_info`: list containing the tips underlying each node, which were what the balances are based on, the balances themselves at each tested node, and the set of nodes that were determined to be negligible due to having too few underlying tips. Note that the balances and underlying tips are provided for all non-negligible (i.e., tested) nodes, not just those identified as BSNs
+
+* `BSNs`: character vector with BSNs as names and values of "group1" and "group2" to indicate for which sample group (or other binary division) the sample balances were higher.
+
+* `FSNs_summary`: list containing each tested function as a separate element. The labels for nodes in each FSN category of the multinomial test are listed per function (or are empty if there were no such FSNs).
+
+* `multinomial_exp_prop`: expected proportions of the three function enrichment categories based on the counts of significant nodes based on functions and balances.
+
