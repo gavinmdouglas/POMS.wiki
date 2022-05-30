@@ -10,7 +10,7 @@
 
 * [How can I get the taxa labels of tips on either side of a node?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions#how-can-i-get-the-taxa-labels-of-tips-on-either-side-of-a-node)
 
-* [How could I visualize the POMS results?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-asked-questions#how-could-i-visualize-the-poms-results)
+* [How can I visualize the POMS results?](https://github.com/gavinmdouglas/POMS/wiki/Frequently-asked-questions#how-can-i-visualize-the-poms-results)
 
 <br/>
 
@@ -51,7 +51,7 @@ You can use the `node_taxa` function for this purpose ([see example](https://git
 <br/>
 
 
-### How could I visualize the POMS results?
+### How can I visualize the POMS results?
 
 One key way to visualize the results would be to make summaries of the number of FSNs of each type, particularly for any functions that are significant based on the multinomial test.
 
