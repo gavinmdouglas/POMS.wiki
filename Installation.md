@@ -1,5 +1,3 @@
-# Installation
-
 Currently the easiest way to install POMS is from GitHub using devtools:
 
 ```R
