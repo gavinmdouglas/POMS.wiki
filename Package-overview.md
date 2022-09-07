@@ -14,7 +14,7 @@ These are the functions that are accessible after loading the POMS library in R.
 
 * **subset_by_col_and_filt** - Subset dataframe by column names and then post-filter
 
-* ** phylolm_summary** -  Convenience function for running phylogenetic regression with the [`phylolm` R package](https://cran.r-project.org/web/packages/phylolm/index.html) based on specified response and dependent variable input vectors.
+* **phylolm_summary** -  Convenience function for running phylogenetic regression with the [`phylolm` R package](https://cran.r-project.org/web/packages/phylolm/index.html) based on specified response and dependent variable input vectors.
 
 * **genome_content_phylo_regress** - Function that applies `phylolm_summary` based on a given response variables and all functions in a specified genome function copy number table.
 
