@@ -18,6 +18,6 @@ These are the functions that are accessible after loading the POMS library in R.
 
 * **genome_content_phylo_regress** - Function that applies `phylolm_summary` based on a given response variables and all functions in a specified genome function copy number table.
 
-* **prevalence_norm_logit** - Function for computing the prevalence score introduced in `phylogenize`. Note that this code is a minor modification from the [R implementation of `phylogenize`](https://bitbucket.org/pbradz/phylogenize/src/master/package/phylogenize/R/).
+* **prevalence_norm_logit** - Function for computing the prevalence scores introduced in `phylogenize`. Note that this code is a minor modification from the [R implementation of `phylogenize`](https://bitbucket.org/pbradz/phylogenize/src/master/package/phylogenize/R/).
 
 * **specificity_scores** -  Function for computing the environmental specificity scores introduced in `phylogenize`. Note that this code is a minor modification from the [R implementation of `phylogenize`](https://bitbucket.org/pbradz/phylogenize/src/master/package/phylogenize/R/).
