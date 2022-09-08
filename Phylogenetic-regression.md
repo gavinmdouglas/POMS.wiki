@@ -1,5 +1,3 @@
-**UNDER CONSTRUCTION**
-
 ### Overview
 
 Although the POMS workflow (i.e., `POMS_pipeline`) is the key purpose of this R package, we also implemented convenience functions for running phylogenetic regression as part of the `POMS` R package. These functions are `phylolm_summary` and `genome_content_phylo_regress`, which are wrappers for the [`phylolm` R package](https://cran.r-project.org/web/packages/phylolm/index.html). Please make sure you cite the paper describing this package if you use these functions:
