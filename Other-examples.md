@@ -38,7 +38,7 @@ head(ex_taxa_labels)
 # GCF_001487125    Bacteria Bacteroidetes Bacteroidia Bacteroidales Porphyromonadaceae        <NA>
 ```
 
-Get vector of all BSN labels in output (note that this assumes that the [basic workflow example](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow)** was already run in this environment)
+Get vector of all BSN labels in output (note that **this assumes that the [basic workflow example](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow)** was already run in this environment)
 ```R
 all_BSNs <- names(POMS_out$BSNs)
 
@@ -70,7 +70,7 @@ The key POMS output corresponds to counts of different node types in an input ph
 
 One way to do this is with the [ggtree](http://bioconductor.org/packages/release/bioc/html/ggtree.html) R package, which is an extremely useful tool. If you use ggtree, please make sure to cite the [paper](https://doi.org/10.1111/2041-210X.12628). 
 
-You can see how to make quick visualizations based on the output of POMS_pipeline below. As above, this assumes that you have already run  the [basic workflow example](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow)** in this R environment.
+You can see how to make quick visualizations based on the output of POMS_pipeline below. As above, **this assumes that you have already run  the [basic workflow example](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow)** in this R environment.
 
 ```R
 library(POMS)
