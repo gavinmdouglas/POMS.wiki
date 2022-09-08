@@ -61,7 +61,7 @@ t(POMS_out$results)
 * `multinomial_p` and `multinomial_corr` P and corrected P-value (`BH` by default) based on multinomial test.
 
 The other default output elements in `POMS_out` are:
-* `balance_info`: list containing the tips underlying each node, which were what the balances are based on, the balances themselves at each tested node, and the set of nodes that were determined to be negligible due to having too few underlying tips. Note that the balances and underlying tips are provided for all non-negligible (i.e., tested) nodes, not just those identified as BSNs
+* `balance_info`: list containing the tips underlying each node, which were what the balances are based on, the balances themselves at each tested node, and the set of nodes that were determined to be negligible due to having too few underlying tips. Note that the balances and underlying tips are provided for all non-negligible (i.e., tested) nodes, not just those identified as BSNs.
 
 * `BSNs`: character vector with BSNs as names and values of "group1" and "group2" to indicate for which sample group (or other binary division) the sample balances were higher.
 
