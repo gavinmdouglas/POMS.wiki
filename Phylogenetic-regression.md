@@ -16,9 +16,9 @@ Although the POMS workflow (i.e., `POMS_pipeline`) is the key purpose of this R 
 
 
 
-### Example usage: Phylogenetic regression of KO copy number against taxa prevalence scores
+### Example usage: Phylogenetic regression of function copy number against taxa specificity scores
 
-The main phylogenetic regression workflow we focus on in the POMS manuscript is regression of function copy number against taxa prevalence scores. There is a separate regression for each different microbial function in the dataset (and the taxa prevalence scores are the same in all cases, as they are not based on the functional content).
+The main phylogenetic regression workflow we focus on in the POMS manuscript is regression of function copy number against taxa environmental specificity scores. There is a separate regression for each different microbial function in the dataset (and the environmental specificity scores are the same in all cases, as they are not based on the functional content). The "environment" in this case will be a specific sample grouping.
 
 You can see an example of how to do this, using the same dataset as used for the `POMS_pipeline` example usage, below.
 
@@ -49,25 +49,26 @@ head(sample_metadata)
 # 6  DRR042349 Group1
 
 
-# Command to compute the taxa prevalence scores.
-prevalence_scores <- prevalence_norm_logit(abun_table = ex_taxa_abun,
-                                           meta_table = sample_metadata,
-                                           focal_var_level = "Group1",
-                                           var_colname = "Group",
-                                           sample_colname = "Sample")
+# Command to compute the taxa specificity scores
+specificity <- specificity_scores(abun_table = ex_taxa_abun,
+                                  meta_table = sample_metadata,
+                                  focal_var_level = "Group1",
+                                  var_colname = "Group",
+                                  sample_colname = "Sample")
 
-head(prevalence_scores)
+# Print out a few "environmental specificity scores" (ess):
+head(specificity$ess)
 # SRR5558051_bin.9 ERR321543_bin.17       18048_2_90    GCF_000243215    GCF_900091655    GCF_001487125 
-#        5.170484         5.170484         5.866468         5.866468         5.866468         5.170484 
+#         4.549826         4.245221         0.526192         4.210167         4.210167         4.549826
 
 
-# Need to subset the function copy number table for this example so that it contains the same 
+# We need to subset the function copy number table for this example so that it contains the same 
 # genomes as in the taxa abundance table (and not more, as it currently does).
-ex_func_subset <- ex_func[names(prevalence_scores), ]
+ex_func_subset <- ex_func[names(specificity$ess), ]
 
 
-# Finally, run regression of the copy numbers of each function independently against the taxa prevalence scores.
-regress_out <- genome_content_phylo_regress(y = prevalence_scores,
+# Finally, run regression of the copy numbers of each function independently against the specificity scores.
+regress_out <- genome_content_phylo_regress(y = specificity$ess,
                                             func = ex_func_subset,
                                             in_tree = ex_tree,
                                             ncores = 1)
@@ -75,8 +76,9 @@ regress_out <- genome_content_phylo_regress(y = prevalence_scores,
 # This is the final output (for only two functions for this quick example),
 # which describes the intercept, slope, and p-value for each model fit.
 regress_out
-#        intersect     slope            p
-# K07106  3.135205 -1.396134 1.301713e-01
-# K02036 -1.527191  4.476178 9.313909e-09
+
+#        intersect      slope           p
+# K07106  3.196044 -0.6341404 0.329669934
+# K02036  1.316976  1.7667240 0.003438729
 
 ```
