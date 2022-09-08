@@ -16,3 +16,67 @@ Although the POMS workflow (i.e., `POMS_pipeline`) is the key purpose of this R 
 
 
 
+### Example usage: Phylogenetic regression of KO copy number against taxa prevalence scores
+
+The main phylogenetic regression workflow we focus on in the POMS manuscript is regression of function copy number against taxa prevalence scores. There is a separate regression for each different microbial function in the dataset (and the taxa prevalence scores are the same in all cases, as they are not based on the functional content).
+
+You can see an example of how to do this, using the same dataset as used for the `POMS_pipeline` example usage, below.
+
+
+```R
+setwd("path/to/POMS/example_files/")
+
+library(POMS)
+
+ex_taxa_abun <- read.table("ex_taxa_abun.tsv.gz", header = TRUE, sep = "\t", row.names = 1)
+ex_func <- read.table("ex_func.tsv.gz", header = TRUE, sep = "\t", row.names = 1)
+ex_tree <- ape::read.tree("ex_tree.newick")
+ex_group1 <- read.table("ex_group1.txt.gz", stringsAsFactors = FALSE)$V1
+ex_group2 <- read.table("ex_group2.txt.gz", stringsAsFactors = FALSE)$V1
+
+# Format sample groupings into table format.
+sample_metadata <- data.frame(Sample = c(ex_group1, ex_group2),
+                              Group = c(rep(x = "Group1", times = length(ex_group1)),
+                                        rep(x = "Group2", times = length(ex_group2))))
+
+head(sample_metadata)
+#      Sample  Group
+# 1  ERR321132 Group1
+# 2 SRR2992903 Group1
+# 3  DRR042340 Group1
+# 4 SRR5127856 Group1
+# 5 SRR5127795 Group1
+# 6  DRR042349 Group1
+
+
+# Command to compute the taxa prevalence scores.
+prevalence_scores <- prevalence_norm_logit(abun_table = ex_taxa_abun,
+                                           meta_table = sample_metadata,
+                                           focal_var_level = "Group1",
+                                           var_colname = "Group",
+                                           sample_colname = "Sample")
+
+head(prevalence_scores)
+# SRR5558051_bin.9 ERR321543_bin.17       18048_2_90    GCF_000243215    GCF_900091655    GCF_001487125 
+#        5.170484         5.170484         5.866468         5.866468         5.866468         5.170484 
+
+
+# Need to subset the function copy number table for this example so that it contains the same 
+# genomes as in the taxa abundance table (and not more, as it currently does).
+ex_func_subset <- ex_func[names(prevalence_scores), ]
+
+
+# Finally, run regression of the copy numbers of each function independently against the taxa prevalence scores.
+regress_out <- genome_content_phylo_regress(y = prevalence_scores,
+                                            func = ex_func_subset,
+                                            in_tree = ex_tree,
+                                            ncores = 1)
+
+# This is the final output (for only two functions for this quick example),
+# which describes the intercept, slope, and p-value for each model fit.
+regress_out
+#        intersect     slope            p
+# K07106  3.135205 -1.396134 1.301713e-01
+# K02036 -1.527191  4.476178 9.313909e-09
+
+```
