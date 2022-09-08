@@ -95,7 +95,7 @@ Let's imagine we want to plot the distribution of the different categories of FS
 
 In addition, optionally we could label nodes with representative taxa. This gets messy with large tree, but nonetheless is useful in some cases. Note that this requires taxa labels in the same format as described in the [Identifying representative taxa on each side of a particular node](https://github.com/gavinmdouglas/POMS/wiki/Other-examples#identifying-representative-taxa-on-each-side-of-a-particular-node) example.
 
-Again, `POMS_out` in the below code is assumed to be present in your output after running the [basic workflow example](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow)**.
+Again, `POMS_out` in the below code is assumed to be present in your output after running the [basic workflow example](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow).
 
 ```R
 taxa_table <- read.table("ex_taxa_labels.tsv.gz", header = TRUE, sep = "\t", row.names = 1)
