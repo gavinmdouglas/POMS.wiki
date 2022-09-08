@@ -56,10 +56,13 @@ specificity <- specificity_scores(abun_table = ex_taxa_abun,
                                   var_colname = "Group",
                                   sample_colname = "Sample")
 
-# Print out a few "environmental specificity scores" (ess):
+# Print out a few "environmental specificity scores" (ess).
+# These scores are a measure of how specific each taxon is for Group1 samples.
 head(specificity$ess)
+
 # SRR5558051_bin.9 ERR321543_bin.17       18048_2_90    GCF_000243215    GCF_900091655    GCF_001487125 
 #         4.549826         4.245221         0.526192         4.210167         4.210167         4.549826
+
 
 
 # We need to subset the function copy number table for this example so that it contains the same 
