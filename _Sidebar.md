@@ -8,4 +8,6 @@
 
 **[Other examples](https://github.com/gavinmdouglas/POMS/wiki/Other-examples)**
 
+**[Phylogenetic regression](https://github.com/gavinmdouglas/POMS/wiki/Phylogenetic-regression)**
+
 **[Frequently asked questions](https://github.com/gavinmdouglas/POMS/wiki/Frequently-Asked-Questions)**
