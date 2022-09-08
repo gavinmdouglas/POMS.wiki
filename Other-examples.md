@@ -11,7 +11,7 @@
 
 You can use the `node_taxa` function to get representative taxa on the left-hand and right-hand side of a specific node.
 
-For instance, **after running the [basic workflow example](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow)** you could imagine that we were interested in determining the representative taxa underlying all BSNs in the tree. You can see how one could do an analysis like that with the below code.
+For instance, **after running** the [basic workflow example](https://github.com/gavinmdouglas/POMS/wiki/Basic-workflow) you could imagine that we were interested in determining the representative taxa underlying all BSNs in the tree. You can see how one could do an analysis like that with the below code.
 
 ```R
 setwd("path/to/POMS/example_files/")
