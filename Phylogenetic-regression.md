@@ -6,7 +6,7 @@ Although the POMS workflow (i.e., `POMS_pipeline`) is the key purpose of this R 
 
 ***
 
-[Phylogenize](https://phylogenize.org/tutorial) is a tool for running phylogenetic regression with microbiome data as well that implemented several novel metrics, including prevalence and specificity scores. We re-implemented the R functions for computing these scores, based on minor modifications of the original `phylogenize` R functions so that they would be compatible with more general input files. The POMS functions for computing these scores are `prevalence_norm_logit` and `specificity_scores` for the prevalence and environmental specificity scores, respectively. If you use these functions please be sure to cite the paper where these metrics were first described and the `phylogeneize` paper:
+[Phylogenize](https://phylogenize.org/tutorial) is a tool for running phylogenetic regression with microbiome data as well that implemented several novel metrics, including prevalence and specificity scores. We re-implemented the R functions for computing these scores, based on minor modifications of the original `phylogenize` R functions so that they would be compatible with more general input files. The POMS functions for computing these scores are `prevalence_norm_logit` and `specificity_scores` for the prevalence and environmental specificity scores, respectively. If you use these functions please be sure to cite the paper where these metrics were first described and the `phylogenize` paper:
 
 > _[Bradley, P. H., Nayfach, S. & Pollard, K. S. Phylogeny-corrected identification of microbial gene families relevant to human gut colonization. PLoS Comput. Biol. 14, e1006242 (2018).](https://academic.oup.com/sysbio/article/63/3/397/1649891)_
 
