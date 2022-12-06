@@ -16,9 +16,9 @@
 
 
 ### How should I cite POMS? 
-Please cite this preprint if you use POMS:
+Please cite our paper if you use POMS:
 
-[Gavin M. Douglas, Molly G. Hayes, Morgan G. I. Langille, Elhanan Borenstein. 2022. Integrating phylogenetic and functional data in microbiome studies. bioRxiv. doi: 10.1101/2022.02.21.480893.](https://www.biorxiv.org/content/10.1101/2022.02.21.480893v1)
+[Gavin M. Douglas, Molly G. Hayes, Morgan G. I. Langille, Elhanan Borenstein. 2022. Integrating phylogenetic and functional data in microbiome studies. Bioinformatics 38 (22):5055-5063.](https://academic.oup.com/bioinformatics/article/38/22/5055/6731923)
 
 Be sure to also cite any related tools you might have used as well, such as [ape](https://rdrr.io/cran/ape/) and [ggtree](https://guangchuangyu.github.io/ggtree-book/chapter-ggtree.html), depending on your workflow.
 
