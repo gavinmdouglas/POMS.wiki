@@ -155,7 +155,7 @@ ggtree(K07106_node_info$prepped_tree, layout  =  "rectangular", branch.length = 
   geom_nodelab(hjust = -0.1, vjust = 0.5)
 ```
 
-<img src="https://github.com/gavinmdouglas/POMS/blob/main/images/ggtree_ex1.png" width=700/>
+<img src="https://github.com/gavinmdouglas/POMS/blob/main/man/images/ggtree_ex1.png" width=700/>
 
 In this example, all tested nodes are annotated with squares (i.e., all nodes lacking a square at all were considered negligible and were ignored by the pipeline).
 
@@ -183,4 +183,4 @@ ggtree(K07106_node_info$prepped_tree, layout  =  "circular", branch.length = "no
   geom_nodepoint(aes(subset = (node %in% K07106_node_info$all_BSNs_i)), color = "black", fill = "black", alpha = 0.75, size = 6, pch = 21)
 ```
 
-<img src="https://github.com/gavinmdouglas/POMS/blob/main/images/ggtree_ex2.png" width=700/>
+<img src="https://github.com/gavinmdouglas/POMS/blob/main/man/images/ggtree_ex2.png" width=700/>
