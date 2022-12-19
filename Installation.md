@@ -7,7 +7,7 @@ install.packages("POMS")
 ```
 
 
-## Devtools
+## From GitHub
 You can also install `POMS` from GitHub using `devtools`:
 
 ```R
